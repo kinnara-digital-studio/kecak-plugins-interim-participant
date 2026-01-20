@@ -27,6 +27,7 @@ import java.util.stream.Collectors;
 public class Utilities {
     public final static String APPLICATION_ID = "InterimParticipant";
     public final static String FORM_PARTICIPANT_MASTER = "participant_master";
+    public final static String TABLE_PARTICIPANT_MASTER = "intrm_m_participant";
 //    public final static String FORM_ASSIGNMENT_HISTORY = "assignment_history";
 
     public final static String FIELD_ORIGINAL_PARTICIPANT = "employee";
